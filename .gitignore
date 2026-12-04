@@ -108,7 +108,7 @@ build/
 Thumbs.db
 
 # Trading specific
-/data/
-/backtest_results/
-/trade_logs/
+data/
+backtest_results/
+trade_logs/
 *.csv
